@@ -1,5 +1,7 @@
 # Last 30 days
 
+<img src="assets/icon.png" width="128">
+
 Last 30 days is the skill a Grok Bot loads when it needs to know what people are saying about a topic, person, company, or product in the last 30 days, or a shorter window, before it writes a news post, reply, or summary. It researches with the X connector and web search, ranks by real engagement, and returns a short cited brief.
 
 The method is adapted from [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) (MIT). This repo keeps the research method only. It does not ship that project's Python engine, setup wizard, MCP bundle, or key-storage flow.
