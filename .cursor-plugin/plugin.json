@@ -1,0 +1,20 @@
+{
+  "name": "last30days",
+  "displayName": "Last 30 days",
+  "version": "1.0.0",
+  "description": "What people are saying about a topic in the last 30 days, from X and the web.",
+  "author": {
+    "name": "Rushabh Shah"
+  },
+  "homepage": "https://github.com/rxshah/last30days",
+  "repository": "https://github.com/rxshah/last30days",
+  "license": "MIT",
+  "keywords": [
+    "last30days",
+    "x",
+    "research",
+    "news"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}
